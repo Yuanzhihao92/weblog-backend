@@ -1,0 +1,20 @@
+# 应用服务 WEB 访问端口
+server:
+  port:8080
+
+spring:
+  profiles:
+    active: dev
+
+#  统一响应类是否返回空字段设置
+#  jackson:
+#    default-property-inclusion: non_null
+#    date-format: yyyy-MM-dd HH:mm:ss
+
+jwt:
+  issuer: zhyuan
+  secret: 9THPXfp7Adsb9+sOOCHuXEVrhqeZWP2v1VXaEmaGRQrRTow7k4k/UgzIz8glt19Ix/9bL+c8euu2TS7J/3454A==
+
+  tokenExpireTime: 1440
+  tokenHeaderKey: Authorization
+  tokenPrefix: Bearer
