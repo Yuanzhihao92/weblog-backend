@@ -20,7 +20,9 @@ public enum ResponseCodeEnum implements BaseExceptionInterface {
     PARAM_NOT_VALID("10001", "参数错误"),
     LOGIN_FAIL("20000","登录失败"),
     USERNAME_OR_PWD_ERROR("20001","用户名密码错误"),
-    UNTHORIZED("20002","权限不足，请先登录")
+    UNTHORIZED("20002","权限不足，请先登录"),
+    FORBIDDEN("20004", "演示账号仅支持查询操作！"),
+
     ;
 
 
